@@ -1,0 +1,5 @@
+Customer Ann Lee (ann.lee@mail.example, +49 30 1234567) was charged twice.
+Card 4111 1111 1111 1111, refund to DE89 3704 0044 0532 0130 00.
+Order 4111 1111 1111 1112 is not a card number, the checksum is wrong.
+She wrote again from ann.lee@mail.example this morning.
+Database for the lookup: postgres://support:tr0ub4dor3@db.internal/orders
